@@ -26,7 +26,3 @@ The command prints JSON with an emotion, approximate quadrant, matched terms, an
 ```shell
 python -m unittest discover -s tests -v
 ```
-
-## Extend
-
-Add or adjust English terms in `LEXICON` and review `RUSSELL_QUADRANTS` in `app.py`. For a production system, evaluate on an appropriate, labeled dataset and report class-specific performance and limitations before making accuracy claims.
